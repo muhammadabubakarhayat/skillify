@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Daily Habit Tracker</h1>
+        </header>
+
+        <div class="date-display">
+            <span id="current-date"></span>
+        </div>
+
+        <div class="calendar-container">
+            <div class="week-header">
+                <div class="week-days" id="week-days"></div>
+            </div>
+        </div>
+
+        <div class="weekly-progress">
+            <h3>Weekly Progress</h3>
+            <div class="progress-container">
+                <div class="progress-bar" id="weekly-progress-bar"></div>
+                <span id="weekly-progress-text">0%</span>
+            </div>
+        </div>
+
+        <div class="habits-container" id="habits-container">
+            <div class="no-habits" id="no-habits-message">
+                No habits yet. Add your first habit!
+            </div>
+        </div>
+
+        <button class="add-habit-btn" id="add-habit-btn">+</button>
+
+        <!-- Add Habit Modal -->
+        <div class="modal" id="add-habit-modal">
+            <div class="modal-content">
+                <span class="close-btn" id="close-modal-btn">&times;</span>
+                <h2>Add New Habit</h2>
+                <div class="form-group">
+                    <input type="text" id="habit-name" placeholder="Habit name (e.g., Drink Water)" autofocus>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="add-reminder">
+                        Add Daily Reminder
+                    </label>
+                </div>
+                <div class="form-group" id="reminder-time-group" style="display: none;">
+                    <label>Reminder Time</label>
+                    <input type="time" id="reminder-time">
+                </div>
+                <div class="modal-actions">
+                    <button class="cancel-btn" id="cancel-add-habit">Cancel</button>
+                    <button class="submit-btn" id="submit-habit">Add Habit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
